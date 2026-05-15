@@ -1,0 +1,73 @@
+{
+  "query": "shampoo",
+  "fetched_at": "2026-05-15T00:48:58.731839",
+  "count": 6,
+  "results": [
+    {
+      "source": "Open Beauty Facts",
+      "title": "Johnsons Johnsons",
+      "price": 10.45,
+      "currency": "USD",
+      "rating": 4.8,
+      "reviews": 1025,
+      "category": "fr:baby-shampoo",
+      "image": "",
+      "url": "https://world.openbeautyfacts.org/cgi/search.pl?search_terms=shampoo"
+    },
+    {
+      "source": "Open Beauty Facts",
+      "title": "shampo johnsons",
+      "price": 24.82,
+      "currency": "USD",
+      "rating": 4.0,
+      "reviews": 363,
+      "category": "hair",
+      "image": "",
+      "url": "https://world.openbeautyfacts.org/cgi/search.pl?search_terms=shampoo"
+    },
+    {
+      "source": "Open Beauty Facts",
+      "title": "Vita\u00efa",
+      "price": 39.15,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 1205,
+      "category": "hair",
+      "image": "",
+      "url": "https://world.openbeautyfacts.org/cgi/search.pl?search_terms=shampoo"
+    },
+    {
+      "source": "Open Beauty Facts",
+      "title": "Herbal Essences Coconut Milk",
+      "price": 47.87,
+      "currency": "USD",
+      "rating": 4.0,
+      "reviews": 1503,
+      "category": "health-beauty",
+      "image": "",
+      "url": "https://world.openbeautyfacts.org/cgi/search.pl?search_terms=shampoo"
+    },
+    {
+      "source": "Open Beauty Facts",
+      "title": "SHAMPOO",
+      "price": 74.28,
+      "currency": "USD",
+      "rating": 4.1,
+      "reviews": 2311,
+      "category": "non-food-products",
+      "image": "",
+      "url": "https://world.openbeautyfacts.org/cgi/search.pl?search_terms=shampoo"
+    },
+    {
+      "source": "Open Beauty Facts",
+      "title": "Deliplus Argan oil shampoo",
+      "price": 85.36,
+      "currency": "USD",
+      "rating": 3.6,
+      "reviews": 1846,
+      "category": "hygiene",
+      "image": "",
+      "url": "https://world.openbeautyfacts.org/cgi/search.pl?search_terms=shampoo"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "query": "vitamin C serum",
+  "fetched_at": "2026-05-15T00:35:53.601743",
+  "count": 6,
+  "results": [
+    {
+      "source": "Open Beauty Facts",
+      "title": "Babaria Vitamin c serum",
+      "price": 14.27,
+      "currency": "USD",
+      "rating": 4.7,
+      "reviews": 58,
+      "category": "non-food-products",
+      "image": "",
+      "url": "https://world.openbeautyfacts.org/cgi/search.pl?search_terms=vitamin+C+serum"
+    },
+    {
+      "source": "Open Beauty Facts",
+      "title": "Brightening Vitamin C Facial Serum",
+      "price": 20.3,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 1532,
+      "category": "beauty",
+      "image": "",
+      "url": "https://world.openbeautyfacts.org/cgi/search.pl?search_terms=vitamin+C+serum"
+    },
+    {
+      "source": "Open Beauty Facts",
+      "title": "Unilever, Simple Vitamins C+E+F booster serum",
+      "price": 29.84,
+      "currency": "USD",
+      "rating": 4.8,
+      "reviews": 1823,
+      "category": "beauty",
+      "image": "",
+      "url": "https://world.openbeautyfacts.org/cgi/search.pl?search_terms=vitamin+C+serum"
+    },
+    {
+      "source": "Open Beauty Facts",
+      "title": "Revuele Vitamin C serum",
+      "price": 33.89,
+      "currency": "USD",
+      "rating": 3.7,
+      "reviews": 1605,
+      "category": "cosmetic-products",
+      "image": "",
+      "url": "https://world.openbeautyfacts.org/cgi/search.pl?search_terms=vitamin+C+serum"
+    },
+    {
+      "source": "Open Beauty Facts",
+      "title": "Garnier SkinActive Vitamin C Glow Booster Serum",
+      "price": 61.8,
+      "currency": "USD",
+      "rating": 4.9,
+      "reviews": 1862,
+      "category": "nl:beauty",
+      "image": "",
+      "url": "https://world.openbeautyfacts.org/cgi/search.pl?search_terms=vitamin+C+serum"
+    },
+    {
+      "source": "Open Beauty Facts",
+      "title": "Disaar Disaar vitamin C Serum",
+      "price": 83.97,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 462,
+      "category": "beauty",
+      "image": "",
+      "url": "https://world.openbeautyfacts.org/cgi/search.pl?search_terms=vitamin+C+serum"
+    }
+  ]
+}
